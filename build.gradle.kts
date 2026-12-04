@@ -2,7 +2,7 @@ plugins {
 	id("java")
 	id("application")
 	// Create Java API from OpenAPI specification
-	id("org.openapi.generator") version "7.27.0"
+	id("org.openapi.generator") version "7.28.0"
 	// Dependencies list and diff automation in command line and CI/CD
 	id("org.cyclonedx.bom") version "3.6.1"
 	// Docker image creation
